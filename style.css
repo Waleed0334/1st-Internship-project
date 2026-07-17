@@ -1,0 +1,281 @@
+       *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    padding-top:80px;
+}
+.logo-img{
+  height: 50px;
+}
+.navbar{
+    background-color: #2b2a2a;
+}
+
+.navbar-brand{
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.navbar-nav .nav-link{
+    color:white;
+    margin-left:20px;
+    font-size:14px;
+    transition:.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#ff2d2d;
+}.heromain{
+    background:
+        linear-gradient(rgba(255,255,255,.5)),
+        url("https://previews.123rf.com/images/armpannawat/armpannawat1502/armpannawat150200070/36571113-blurred-supermarket-for-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 650px;
+}
+.top-bar{
+    background-color: rgb(177, 4, 4);
+}
+.slide-text{
+    gap: 130px !important;
+    background-color: whitesmoke;
+}
+.boxes{
+  height: 300px !important;
+}
+.category-card{
+    background-color: rgb(233, 229, 231) !important;
+    height: 80% !important;
+}
+.points{
+    background-color: rgb(245, 242, 244);
+    border-radius: 1px solid rgb(226, 211, 220); 
+}
+
+        
+        .boxup2{
+            height: 120px;
+            width: 170px;
+            position: absolute;
+            top:67%;
+            left:50px;
+            border-radius:10px ;
+            border: 2px solid white;
+            background-color: white;
+        }
+        
+        .boxup1{
+            height: 150px;
+            width: 170px;
+            position: absolute;
+            top:400px;
+            left:500px;
+            border-radius:10px ;
+        }
+.services-section{
+   background:
+        linear-gradient(rgba(255,255,255,.7)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwsP_Dc_LS6n_k8BYFOivaLrw7IJDUpfPnpuvKCP_AJ4O8rs7WYwZO38U&s=10");
+    background-size: cover;
+    width:auto;
+   
+}
+.map-button{
+  border-radius: 10px;
+  margin-left: 20px !important;
+}
+.footerimg{
+    object-fit: cover;
+    height: 350px !important;
+
+}
+footer{
+    background-color: #2b2a2a;
+    
+}
+.icons{
+    color: white !important;
+    
+}
+.imghero{
+    height: 400px !important;
+}
+
+.imghero1{
+    height: 500px !important;
+}
+.service-card{
+    background: #fafafa;
+    padding: 25px;
+    width: 300px;
+    height: 250px !important;
+    border:1px solid black;
+    border-bottom-color: #f01d1d;
+    
+}
+
+@media (max-width:992px){
+
+.slide-text{
+    gap:30px !important;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.service-card{
+    width:100%;
+}
+
+.imghero,
+.imghero1{
+    height:auto !important;
+    width:100% !important;
+}
+
+.boxup1{
+    left:20px;
+    top:auto;
+    bottom:20px;
+}
+
+.boxup2{
+    left:20px;
+    top:auto;
+    bottom:20px;
+}
+
+.w-50{
+    width:100% !important;
+}
+
+.heroimg{
+    text-align:center;
+}
+
+.heroimg .btn{
+    margin-top:10px;
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+.heromain{
+    min-height:auto;
+    padding:40px 0;
+}
+
+.display-4{
+    font-size:2rem;
+}
+
+.slide-text{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px !important;
+    padding:15px;
+}
+
+
+
+.boxes{
+    height:auto !important;
+}
+
+.category-card{
+    height:auto !important;
+}
+
+.points{
+    padding:10px;
+}
+
+.service-card{
+    width:100%;
+    height:auto !important;
+}
+
+.imghero,
+.imghero1{
+    width:100% !important;
+    height:auto !important;
+}
+
+.boxup1,
+.boxup2{
+    position:relative;
+    left:0;
+    top:0;
+    bottom:0;
+    margin-top:20px;
+}
+
+.map-button{
+    margin-left:0 !important;
+    margin-top:20px;
+}
+
+footer .d-flex{
+    flex-wrap:wrap;
+}
+
+footer .col-4,
+footer .col-lg-2,
+footer .col-6{
+    width:100%;
+    margin:0;
+    padding:20px;
+}
+
+.heroimg .btn{
+    display:block;
+    width:100%;
+    margin:10px 0;
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar-brand{
+    font-size:28px !important;
+}
+
+.display-4{
+    font-size:1.7rem;
+}
+
+h2{
+    font-size:1.5rem;
+}
+
+.btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+.footerimg{
+    height:220px !important;
+}
+
+}
+@media (min-width:1700px){
+
+    nav{
+      margin: auto;
+    }
+
+    nav,section,footer,header{
+        width: 20% !important;
+        max-width:1330;
+        position: relative;
+        left:40%;
+    }}
