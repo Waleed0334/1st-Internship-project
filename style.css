@@ -1,0 +1,214 @@
+        .navbar{
+            background:#fff;
+            padding:0;
+        }
+
+        .navbar-brand{
+            font-size:30px;
+            font-weight:bold;
+        }
+
+        .nav-item{
+            border-left:1px solid #e5e5e5;
+        }
+
+        .nav-link{
+            padding:30px 25px;
+            color:#555;
+            font-size:12px;
+            text-transform:uppercase;
+        }
+
+        .nav-link:hover{
+            color:#ef4f5a;
+        }
+
+        .active-link{
+            background:#ef4f5a;
+            color:#fff !important;
+        }
+        .sec1-img{
+            background-image: url("bg-img-1.jpg");
+           background-size: cover;
+           height: 500px;
+           width: 100%;
+        }
+       
+
+.inner-div{
+    width: 100%;
+    max-width:850px;
+    background:#fff;
+}
+
+
+.btn-danger{
+    background:#ef4f5a;
+    border:none;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.btn-danger:hover{
+    background:#dc3545;
+}
+.btn-subscribe{
+    background:#ef4f5a;
+    border:1px solid white;
+}
+.inner-card{
+    border:2px solid black
+}
+.places-box{
+    background-color: rgb(209, 208, 207);
+}
+ .video-section{
+height:400px;
+background:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3LBpWUS8rOEviTBJh5xManB93g3sv-A0s_JGx_llAC8lrIIN15ISJr6Pn&s=10);
+background-size:cover;
+background-position:center;
+position:relative;
+}
+
+.overlay{
+height:100%;
+background:rgba(80, 79, 79, 0.45);
+} 
+
+.asia-singapore{
+    background-image: url("bg-img-2.jpg");
+    background-size:cover;
+}
+.contact-bg{
+background:url(bg-img-3.jpg);
+background-size:cover;
+min-height: 600px ;
+}
+@media (min-width:1700px){
+
+    nav{
+      margin: auto;
+    }
+
+    nav,section,footer{
+        width: 20% !important;
+        max-width:1330;
+        position: relative;
+        left:40%;
+    }}
+@media (max-width: 767px){
+
+    body{
+        overflow-x: hidden;
+    }
+    .navbar-brand{
+        font-size:24px;
+    }
+    .nav-link{
+        padding:15px;
+        text-align:center;
+    }
+    .sec1-img{
+        min-height:650px;
+        padding:30px 15px;
+    }
+    .inner-div{
+        max-width:100%;
+        padding:20px !important;
+    }
+    .subscribe-div{
+        height:auto !important;
+        padding:40px 20px;
+        text-align:center;
+    }
+    .subscribe-div h1{
+        font-size:28px;
+    }
+    .col-md-3{
+        text-align:center;
+        margin-bottom:30px;
+    }
+    .card{
+        margin-bottom:30px;
+    }
+    .places-box{
+        display:flex;
+        align-items:center;
+    }
+    .places-box img{
+        width:90px;
+    }
+    .places-box span{
+        font-size:20px !important;
+        margin-left:20px;
+        padding:0 !important;
+    }
+    .video-section{
+        height:250px;
+    }
+.asia-singapore{
+        padding:40px 0;
+    }
+.asia-singapore h1{
+        font-size:34px;
+        text-align:center;
+    }
+.asia-singapore h4{
+        text-align:center;
+        margin-bottom:30px;
+    }
+ .asia-singapore img{
+        width:100%;
+        margin-bottom:20px;
+    }
+
+    .contact-bg{
+        min-height:auto !important;
+        padding:40px 0;
+    }
+    .contact-bg .bg-light{
+        width:100% !important;
+        margin-top:30px;
+    }
+    iframe,
+    img{
+        max-width:100%;
+    }
+    footer{
+        text-align:center;
+    }
+}
+@media (min-width:768px) and (max-width:991px){
+
+    .inner-div{
+        width:100%;
+        max-width:700px;
+    }
+    .subscribe-div h1{
+        font-size:36px;
+    }
+    .card{
+        margin-bottom:30px;
+    }
+    .places-box{
+        display:flex;
+        align-items:center;
+    }
+    .places-box span{
+        margin-left:20px;
+        padding:0 !important;
+    }
+    .asia-singapore h1{
+        text-align:center;
+    }
+    .asia-singapore h4{
+        text-align:center;
+        margin-bottom:30px;
+    }
+    .contact-bg .bg-light{
+        width:100% !important;
+        margin-top:30px;
+    }
+}
+
+

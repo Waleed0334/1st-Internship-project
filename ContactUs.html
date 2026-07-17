@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0f1117;
+            background-image:
+                radial-gradient(ellipse at 20% 50%, rgba(99, 102, 241, 0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.06) 0%, transparent 50%);
+            font-family: 'Inter', sans-serif;
+            padding: 40px 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 600px;
+            background: #16181f;
+            border: 1px solid rgba(255,255,255,0.07);
+            border-radius: 20px;
+            padding: 48px 48px 40px;
+            box-shadow:
+                0 0 0 1px rgba(99, 102, 241, 0.05),
+                0 24px 64px rgba(0,0,0,0.5);
+        }
+     
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #6366f1;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family:  serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: #f0f0f5;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #6b7280;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255,255,255,0.08);
+            margin: 32px 0;
+            margin-bottom: 32px;
+            
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: #9ca3af;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        input,
+        select,textarea{          
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.08);
+            background: #1e2029;
+            color: #f0f0f5;
+            font-size: 14px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: rgba(99, 102, 241, 0.6);
+            background: #1a1c26;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+        select option {
+            background: #1e2029;
+        }
+        .actions {
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn-primary {
+            width: 100%;
+            border-radius: 10px;
+            padding: 13px 24px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: #fff;
+            box-shadow: 0 4px 16px rgba(99, 102, 241, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #4f52d6, #7c3aed);
+            box-shadow: 0 6px 24px rgba(99, 102, 241, 0.4);
+            transform: translateY(-2px);
+        }
+        .btn-reset {         
+            border-radius: 10px;
+            font-family: 'Inter', sans-serif;
+            background: transparent;
+            color: #6b7280;
+            border: 1px solid rgba(255,255,255,0.08);
+            flex: 0 0 auto;
+            padding: 13px 20px;
+        }
+        .btn-reset:hover {
+            border-color: rgba(255,255,255,0.16);
+            color: #9ca3af;
+            background: rgba(255,255,255,0.03);
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="card-header">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact Us</h1>
+        <p class="subtitle">Have a question or project in mind? Fill out the form and we'll get back to you within 24 hours.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <form id="contactForm" action="/submit" method="post">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Enter First Name" required>
+            </div>
+            <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Enter Last Name" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number <span style="color:#3d4150;font-size:11px;text-transform:none;">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+92 333 1234567 ">
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Required Field</label>
+            <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a Field</option>
+                <option value="AI">Artificial Intelligence</option>
+                <option value="DS">Data Science</option>
+                <option value="ML">Machine Learning</option>
+                <option value="CS">Computer Science</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help…" maxlength="150" required></textarea>
+        </div>
+
+        <div class="actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button type="reset" class="btn btn-reset" id="resetBtn">Reset</button>
+        </div>
+
+
+    </form>
+</div>
+
+</body>
+</html>
